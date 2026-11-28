@@ -1384,8 +1384,8 @@
    "id": "toss-pepsi-jero-syugeo-raimhyang-355ml-24gae",
    "name": "펩시 제로 슈거 라임향, 355ml, 24개",
    "platform": "toss",
-   "cardPrice": 14880,
-   "cardPriceCheckedAt": "2026-11-16 14:00",
+   "cardPrice": 14869,
+   "cardPriceCheckedAt": "2026-11-29 08:45",
    "cardListPrice": 26200,
    "source": "mart",
    "status": "tracking-started",
@@ -1396,20 +1396,26 @@
      "price": 14880,
      "ts": "2026-11-16T14:00:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-11-29",
+     "price": 14869,
+     "ts": "2026-11-29T08:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
-    "min": 14880,
-    "minDate": "2026-11-16",
+    "min": 14869,
+    "minDate": "2026-11-29",
     "max": 14880,
     "maxDate": "2026-11-16",
-    "avg": 14880,
-    "latest": 14880,
-    "latestDate": "2026-11-16",
-    "observations": 1,
-    "days": 1
+    "avg": 14874,
+    "latest": 14869,
+    "latestDate": "2026-11-29",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-16T14:00:00+09:00"
+   "lastObservedAt": "2026-11-29T08:45:00+09:00"
   },
   "haetaehtb-galbaesaida-jero-185ml-30gae": {
    "id": "haetaehtb-galbaesaida-jero-185ml-30gae",
@@ -6135,8 +6141,8 @@
    "id": "toss-ggogida-stick-chicken-breast-100g-30",
    "name": "꼬기다 스틱 닭가슴살, 5종혼합, 100g, 30개",
    "platform": "toss",
-   "cardPrice": 32000,
-   "cardPriceCheckedAt": "2026-11-28 23:10",
+   "cardPrice": 37600,
+   "cardPriceCheckedAt": "2026-11-29 08:45",
    "cardListPrice": 99000,
    "source": "mart",
    "status": "tracking-started",
@@ -6147,27 +6153,33 @@
      "price": 32000,
      "ts": "2026-11-28T23:10:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-11-29",
+     "price": 37600,
+     "ts": "2026-11-29T08:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 32000,
     "minDate": "2026-11-28",
-    "max": 32000,
-    "maxDate": "2026-11-28",
-    "avg": 32000,
-    "latest": 32000,
-    "latestDate": "2026-11-28",
-    "observations": 1,
-    "days": 1
+    "max": 37600,
+    "maxDate": "2026-11-29",
+    "avg": 34800,
+    "latest": 37600,
+    "latestDate": "2026-11-29",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-28T23:10:00+09:00"
+   "lastObservedAt": "2026-11-29T08:45:00+09:00"
   },
   "toss-gogijungdok-maeun-dwaejigalbi-jjim-800g-2": {
    "id": "toss-gogijungdok-maeun-dwaejigalbi-jjim-800g-2",
    "name": "고기중독 매운 돼지갈비찜, 800g, 2개",
    "platform": "toss",
-   "cardPrice": 12900,
-   "cardPriceCheckedAt": "2026-11-28 23:10",
+   "cardPrice": 15500,
+   "cardPriceCheckedAt": "2026-11-29 08:45",
    "cardListPrice": 47000,
    "source": "mart",
    "status": "tracking-started",
@@ -6178,27 +6190,33 @@
      "price": 12900,
      "ts": "2026-11-28T23:10:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-11-29",
+     "price": 15500,
+     "ts": "2026-11-29T08:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 12900,
     "minDate": "2026-11-28",
-    "max": 12900,
-    "maxDate": "2026-11-28",
-    "avg": 12900,
-    "latest": 12900,
-    "latestDate": "2026-11-28",
-    "observations": 1,
-    "days": 1
+    "max": 15500,
+    "maxDate": "2026-11-29",
+    "avg": 14200,
+    "latest": 15500,
+    "latestDate": "2026-11-29",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-28T23:10:00+09:00"
+   "lastObservedAt": "2026-11-29T08:45:00+09:00"
   },
   "toss-hanwoo-tupeul-sohanmari-moum-400g": {
    "id": "toss-hanwoo-tupeul-sohanmari-moum-400g",
    "name": "1++한우 투뿔 소한마리 모둠, 400g, 1세트",
    "platform": "toss",
-   "cardPrice": 31610,
-   "cardPriceCheckedAt": "2026-11-28 23:10",
+   "cardPrice": 33900,
+   "cardPriceCheckedAt": "2026-11-29 08:45",
    "cardListPrice": 69900,
    "source": "mart",
    "status": "tracking-started",
@@ -6209,20 +6227,26 @@
      "price": 31610,
      "ts": "2026-11-28T23:10:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-11-29",
+     "price": 33900,
+     "ts": "2026-11-29T08:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 31610,
     "minDate": "2026-11-28",
-    "max": 31610,
-    "maxDate": "2026-11-28",
-    "avg": 31610,
-    "latest": 31610,
-    "latestDate": "2026-11-28",
-    "observations": 1,
-    "days": 1
+    "max": 33900,
+    "maxDate": "2026-11-29",
+    "avg": 32755,
+    "latest": 33900,
+    "latestDate": "2026-11-29",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-28T23:10:00+09:00"
+   "lastObservedAt": "2026-11-29T08:45:00+09:00"
   }
  }
 }

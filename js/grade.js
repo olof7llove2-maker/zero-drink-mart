@@ -312,10 +312,13 @@ function marketRefOf(p) {
   };
 }
 
-/* r55 — 정가 대비 큰 폭(r68: 60% 이상) 할인이면 이력·점수와 무관하게 역대급으로 올립니다. */
+/* r55 — 정가 대비 큰 폭(r68: 60% 이상) 할인이면 이력·점수와 무관하게 역대급으로 올립니다.
+   r74 — 30일 최저보다 지금 값이 비싸면(하루특가가 끝나 값이 오른 날) 올리지 않습니다. */
 function applyDeepCut(p, out) {
   const disc = Number(p && p.discountPct);
   if (!Number.isFinite(disc) || disc < DEEP_CUT_PCT) return out;
+  const l30 = p && p.id && String(p.id).includes("#") ? null : Number(p && p.lowest30d);
+  if (Number.isFinite(l30) && l30 > 0 && typeof p.price === "number" && p.price > l30 * 1.001) return out;
   out.tier = VERDICT_TIERS[0];
   out.badge = GRADE_BANDS[0];
   out.deepCut = true;

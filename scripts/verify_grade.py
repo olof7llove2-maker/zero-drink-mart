@@ -112,9 +112,14 @@ def baseline_of(p, history):
 
 
 def deep_cut(p, out):
-    """r55 — 정가 대비 큰 폭 할인(60% 이상)은 이력·점수와 무관하게 역대급."""
+    """r55 — 정가 대비 큰 폭 할인(60% 이상)은 이력·점수와 무관하게 역대급.
+    r74 — 30일 최저보다 지금 값이 비싸면(하루특가가 끝나 값이 오른 날) 올리지 않는다."""
     disc = p.get("discountPct")
     if isinstance(disc, (int, float)) and disc >= DEEP_CUT_PCT:
+        l30 = None if (p.get("id") and "#" in p["id"]) else p.get("lowest30d")
+        price = p.get("price")
+        if isinstance(l30, (int, float)) and l30 > 0 and isinstance(price, (int, float)) and price > l30 * 1.001:
+            return out
         out["tier"] = "good"
         out["badge"] = "역대급"
         out["deepCut"] = True
