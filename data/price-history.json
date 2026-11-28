@@ -6130,6 +6130,99 @@
     "days": 2
    },
    "lastObservedAt": "2026-11-25T08:35:00+09:00"
+  },
+  "toss-ggogida-stick-chicken-breast-100g-30": {
+   "id": "toss-ggogida-stick-chicken-breast-100g-30",
+   "name": "꼬기다 스틱 닭가슴살, 5종혼합, 100g, 30개",
+   "platform": "toss",
+   "cardPrice": 32000,
+   "cardPriceCheckedAt": "2026-11-28 23:10",
+   "cardListPrice": 99000,
+   "source": "mart",
+   "status": "tracking-started",
+   "statusDetail": "not-tracked",
+   "series": [
+    {
+     "date": "2026-11-28",
+     "price": 32000,
+     "ts": "2026-11-28T23:10:00+09:00",
+     "src": "mart"
+    }
+   ],
+   "stats": {
+    "min": 32000,
+    "minDate": "2026-11-28",
+    "max": 32000,
+    "maxDate": "2026-11-28",
+    "avg": 32000,
+    "latest": 32000,
+    "latestDate": "2026-11-28",
+    "observations": 1,
+    "days": 1
+   },
+   "lastObservedAt": "2026-11-28T23:10:00+09:00"
+  },
+  "toss-gogijungdok-maeun-dwaejigalbi-jjim-800g-2": {
+   "id": "toss-gogijungdok-maeun-dwaejigalbi-jjim-800g-2",
+   "name": "고기중독 매운 돼지갈비찜, 800g, 2개",
+   "platform": "toss",
+   "cardPrice": 12900,
+   "cardPriceCheckedAt": "2026-11-28 23:10",
+   "cardListPrice": 47000,
+   "source": "mart",
+   "status": "tracking-started",
+   "statusDetail": "not-tracked",
+   "series": [
+    {
+     "date": "2026-11-28",
+     "price": 12900,
+     "ts": "2026-11-28T23:10:00+09:00",
+     "src": "mart"
+    }
+   ],
+   "stats": {
+    "min": 12900,
+    "minDate": "2026-11-28",
+    "max": 12900,
+    "maxDate": "2026-11-28",
+    "avg": 12900,
+    "latest": 12900,
+    "latestDate": "2026-11-28",
+    "observations": 1,
+    "days": 1
+   },
+   "lastObservedAt": "2026-11-28T23:10:00+09:00"
+  },
+  "toss-hanwoo-tupeul-sohanmari-moum-400g": {
+   "id": "toss-hanwoo-tupeul-sohanmari-moum-400g",
+   "name": "1++한우 투뿔 소한마리 모둠, 400g, 1세트",
+   "platform": "toss",
+   "cardPrice": 31610,
+   "cardPriceCheckedAt": "2026-11-28 23:10",
+   "cardListPrice": 69900,
+   "source": "mart",
+   "status": "tracking-started",
+   "statusDetail": "not-tracked",
+   "series": [
+    {
+     "date": "2026-11-28",
+     "price": 31610,
+     "ts": "2026-11-28T23:10:00+09:00",
+     "src": "mart"
+    }
+   ],
+   "stats": {
+    "min": 31610,
+    "minDate": "2026-11-28",
+    "max": 31610,
+    "maxDate": "2026-11-28",
+    "avg": 31610,
+    "latest": 31610,
+    "latestDate": "2026-11-28",
+    "observations": 1,
+    "days": 1
+   },
+   "lastObservedAt": "2026-11-28T23:10:00+09:00"
   }
  }
 }
