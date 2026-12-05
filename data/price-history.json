@@ -1384,8 +1384,8 @@
    "id": "toss-pepsi-jero-syugeo-raimhyang-355ml-24gae",
    "name": "펩시 제로 슈거 라임향, 355ml, 24개",
    "platform": "toss",
-   "cardPrice": 14869,
-   "cardPriceCheckedAt": "2026-11-29 08:45",
+   "cardPrice": 16790,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 26200,
    "source": "mart",
    "status": "tracking-started",
@@ -1402,20 +1402,26 @@
      "price": 14869,
      "ts": "2026-11-29T08:45:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 16790,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 14869,
     "minDate": "2026-11-29",
-    "max": 14880,
-    "maxDate": "2026-11-16",
-    "avg": 14874,
-    "latest": 14869,
-    "latestDate": "2026-11-29",
-    "observations": 2,
-    "days": 2
+    "max": 16790,
+    "maxDate": "2026-12-06",
+    "avg": 15513,
+    "latest": 16790,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-29T08:45:00+09:00"
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "haetaehtb-galbaesaida-jero-185ml-30gae": {
    "id": "haetaehtb-galbaesaida-jero-185ml-30gae",
@@ -1993,7 +1999,7 @@
    "name": "스파클 생수, 무라벨, 2L, 30개",
    "platform": "toss",
    "cardPrice": 15980,
-   "cardPriceCheckedAt": "2026-11-25 08:35",
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 25000,
    "source": "mart",
    "status": "tracking-started",
@@ -2016,6 +2022,12 @@
      "price": 15980,
      "ts": "2026-11-25T08:35:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 15980,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
@@ -2023,13 +2035,13 @@
     "minDate": "2026-11-17",
     "max": 15990,
     "maxDate": "2026-11-24",
-    "avg": 15290,
+    "avg": 15462,
     "latest": 15980,
-    "latestDate": "2026-11-25",
-    "observations": 3,
-    "days": 3
+    "latestDate": "2026-12-06",
+    "observations": 4,
+    "days": 4
    },
-   "lastObservedAt": "2026-11-25T08:35:00+09:00"
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "keulrup-aesabisoda-orijineol-tansaneumryo-500ml-12gae": {
    "id": "keulrup-aesabisoda-orijineol-tansaneumryo-500ml-12gae",
@@ -5966,8 +5978,8 @@
    "id": "toss-papane-tongsamgyeop-suyuk-1kg-2",
    "name": "파파네정육점 통삼겹살, 수육용, 1kg, 2개",
    "platform": "toss",
-   "cardPrice": 18810,
-   "cardPriceCheckedAt": "2026-11-24 08:40",
+   "cardPrice": 19800,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 35600,
    "source": "mart",
    "status": "tracking-started",
@@ -5984,26 +5996,33 @@
      "price": 18810,
      "ts": "2026-11-24T08:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 19800,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 15900,
     "minDate": "2026-11-23",
-    "max": 18810,
-    "maxDate": "2026-11-24",
-    "avg": 17355,
-    "latest": 18810,
-    "latestDate": "2026-11-24",
-    "observations": 2,
-    "days": 2
-   }
+    "max": 19800,
+    "maxDate": "2026-12-06",
+    "avg": 18170,
+    "latest": 19800,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
+   },
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "toss-gogijungdok-samgyeop-8mm-1kg": {
    "id": "toss-gogijungdok-samgyeop-8mm-1kg",
    "name": "고기중독 삼겹살, 8mm, 구이용, 1kg, 1개",
    "platform": "toss",
-   "cardPrice": 12990,
-   "cardPriceCheckedAt": "2026-11-24 08:40",
+   "cardPrice": 13800,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 24900,
    "source": "mart",
    "status": "tracking-started",
@@ -6020,26 +6039,33 @@
      "price": 12990,
      "ts": "2026-11-24T08:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 13800,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 11560,
     "minDate": "2026-11-23",
-    "max": 12990,
-    "maxDate": "2026-11-24",
-    "avg": 12275,
-    "latest": 12990,
-    "latestDate": "2026-11-24",
-    "observations": 2,
-    "days": 2
-   }
+    "max": 13800,
+    "maxDate": "2026-12-06",
+    "avg": 12783,
+    "latest": 13800,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
+   },
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "toss-neoldam-godanbaek-baekkop-baegel-10": {
    "id": "toss-neoldam-godanbaek-baekkop-baegel-10",
    "name": "널담 고단백 배꼽 베이글, 맛혼합, 10개",
    "platform": "toss",
-   "cardPrice": 9600,
-   "cardPriceCheckedAt": "2026-11-24 08:40",
+   "cardPrice": 13900,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 27900,
    "source": "mart",
    "status": "tracking-started",
@@ -6056,26 +6082,33 @@
      "price": 9600,
      "ts": "2026-11-24T08:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 13900,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 9600,
     "minDate": "2026-11-23",
-    "max": 9600,
-    "maxDate": "2026-11-24",
-    "avg": 9600,
-    "latest": 9600,
-    "latestDate": "2026-11-24",
-    "observations": 2,
-    "days": 2
-   }
+    "max": 13900,
+    "maxDate": "2026-12-06",
+    "avg": 11033,
+    "latest": 13900,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
+   },
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "toss-benetin-plant-protein-isolate-choco-2kg": {
    "id": "toss-benetin-plant-protein-isolate-choco-2kg",
    "name": "베네틴 플랜트 프로틴 쉐이크 아이솔레이트 초코맛, 2kg, 1개",
    "platform": "toss",
-   "cardPrice": 24800,
-   "cardPriceCheckedAt": "2026-11-23 18:15",
+   "cardPrice": 29900,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 53000,
    "source": "mart",
    "status": "tracking-started",
@@ -6086,26 +6119,33 @@
      "price": 24800,
      "ts": "2026-11-23T18:15:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 29900,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 24800,
     "minDate": "2026-11-23",
-    "max": 24800,
-    "maxDate": "2026-11-23",
-    "avg": 24800,
-    "latest": 24800,
-    "latestDate": "2026-11-23",
-    "observations": 1,
-    "days": 1
-   }
+    "max": 29900,
+    "maxDate": "2026-12-06",
+    "avg": 27350,
+    "latest": 29900,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
+   },
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "toss-woongjin-aesabi-orijineol-500ml-24": {
    "id": "toss-woongjin-aesabi-orijineol-500ml-24",
    "name": "웅진식품 애사비 오리지널, 500ml, 24개",
    "platform": "toss",
-   "cardPrice": 14400,
-   "cardPriceCheckedAt": "2026-11-25 08:35",
+   "cardPrice": 17900,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 28900,
    "source": "mart",
    "status": "tracking-started",
@@ -6122,27 +6162,33 @@
      "price": 14400,
      "ts": "2026-11-25T08:35:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 17900,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 12900,
     "minDate": "2026-11-24",
-    "max": 14400,
-    "maxDate": "2026-11-25",
-    "avg": 13650,
-    "latest": 14400,
-    "latestDate": "2026-11-25",
-    "observations": 2,
-    "days": 2
+    "max": 17900,
+    "maxDate": "2026-12-06",
+    "avg": 15067,
+    "latest": 17900,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-25T08:35:00+09:00"
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "toss-ggogida-stick-chicken-breast-100g-30": {
    "id": "toss-ggogida-stick-chicken-breast-100g-30",
    "name": "꼬기다 스틱 닭가슴살, 5종혼합, 100g, 30개",
    "platform": "toss",
-   "cardPrice": 37600,
-   "cardPriceCheckedAt": "2026-11-29 08:45",
+   "cardPrice": 49600,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 99000,
    "source": "mart",
    "status": "tracking-started",
@@ -6159,27 +6205,33 @@
      "price": 37600,
      "ts": "2026-11-29T08:45:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 49600,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 32000,
     "minDate": "2026-11-28",
-    "max": 37600,
-    "maxDate": "2026-11-29",
-    "avg": 34800,
-    "latest": 37600,
-    "latestDate": "2026-11-29",
-    "observations": 2,
-    "days": 2
+    "max": 49600,
+    "maxDate": "2026-12-06",
+    "avg": 39733,
+    "latest": 49600,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-29T08:45:00+09:00"
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "toss-gogijungdok-maeun-dwaejigalbi-jjim-800g-2": {
    "id": "toss-gogijungdok-maeun-dwaejigalbi-jjim-800g-2",
    "name": "고기중독 매운 돼지갈비찜, 800g, 2개",
    "platform": "toss",
-   "cardPrice": 15500,
-   "cardPriceCheckedAt": "2026-11-29 08:45",
+   "cardPrice": 17900,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 47000,
    "source": "mart",
    "status": "tracking-started",
@@ -6196,27 +6248,33 @@
      "price": 15500,
      "ts": "2026-11-29T08:45:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 17900,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 12900,
     "minDate": "2026-11-28",
-    "max": 15500,
-    "maxDate": "2026-11-29",
-    "avg": 14200,
-    "latest": 15500,
-    "latestDate": "2026-11-29",
-    "observations": 2,
-    "days": 2
+    "max": 17900,
+    "maxDate": "2026-12-06",
+    "avg": 15433,
+    "latest": 17900,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-29T08:45:00+09:00"
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "toss-hanwoo-tupeul-sohanmari-moum-400g": {
    "id": "toss-hanwoo-tupeul-sohanmari-moum-400g",
    "name": "1++한우 투뿔 소한마리 모둠, 400g, 1세트",
    "platform": "toss",
-   "cardPrice": 33900,
-   "cardPriceCheckedAt": "2026-11-29 08:45",
+   "cardPrice": 39900,
+   "cardPriceCheckedAt": "2026-12-06 02:05",
    "cardListPrice": 69900,
    "source": "mart",
    "status": "tracking-started",
@@ -6233,20 +6291,26 @@
      "price": 33900,
      "ts": "2026-11-29T08:45:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 39900,
+     "ts": "2026-12-06T02:05:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 31610,
     "minDate": "2026-11-28",
-    "max": 33900,
-    "maxDate": "2026-11-29",
-    "avg": 32755,
-    "latest": 33900,
-    "latestDate": "2026-11-29",
-    "observations": 2,
-    "days": 2
+    "max": 39900,
+    "maxDate": "2026-12-06",
+    "avg": 35137,
+    "latest": 39900,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-29T08:45:00+09:00"
+   "lastObservedAt": "2026-12-06T02:05:00+09:00"
   },
   "toss-gogijungdok-hanip-samgyeop-500g-4": {
    "id": "toss-gogijungdok-hanip-samgyeop-500g-4",
