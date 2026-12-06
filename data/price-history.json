@@ -1427,8 +1427,8 @@
    "id": "haetaehtb-galbaesaida-jero-185ml-30gae",
    "name": "해태htb 갈배사이다 제로, 185ml, 30개",
    "platform": "coupang",
-   "cardPrice": 11160,
-   "cardPriceCheckedAt": "2026-11-20 17:12",
+   "cardPrice": 11140,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 11160,
    "source": "mart",
    "status": "tracking-started",
@@ -1445,6 +1445,12 @@
      "price": 11160,
      "ts": "2026-11-20T17:12:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 11140,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
@@ -1452,20 +1458,20 @@
     "minDate": "2026-11-18",
     "max": 11160,
     "maxDate": "2026-11-20",
-    "avg": 10090,
-    "latest": 11160,
-    "latestDate": "2026-11-20",
-    "observations": 2,
-    "days": 2
+    "avg": 10440,
+    "latest": 11140,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-20T17:12:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "seupeuraiteu-jero-saida-500ml-24gae": {
    "id": "seupeuraiteu-jero-saida-500ml-24gae",
    "name": "스프라이트 제로 사이다, 500ml, 24개",
    "platform": "coupang",
    "cardPrice": 16530,
-   "cardPriceCheckedAt": "2026-11-20 17:09",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 38800,
    "source": "mart",
    "status": "tracking-started",
@@ -1482,27 +1488,33 @@
      "price": 16530,
      "ts": "2026-11-20T17:09:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 16530,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 16530,
     "minDate": "2026-11-17",
     "max": 16530,
-    "maxDate": "2026-11-17",
+    "maxDate": "2026-12-06",
     "avg": 16530,
     "latest": 16530,
-    "latestDate": "2026-11-20",
-    "observations": 2,
-    "days": 2
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-20T17:09:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "narangd-cider-zero": {
    "id": "narangd-cider-zero",
    "name": "나랑드사이다 제로, 245ml, 30개",
    "platform": "coupang",
-   "cardPrice": 12770,
-   "cardPriceCheckedAt": "2026-11-20 07:45",
+   "cardPrice": 12510,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 15000,
    "sourceUrl": "https://www.couprice.co.kr/products/x-7447842898",
    "couprice": {
@@ -1840,20 +1852,26 @@
      "price": 12770,
      "ts": "2026-11-20T07:45:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 12510,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-22T10:02:43.259366+00:00",
-   "lastObservedAt": "2026-11-20T07:45:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "stats": {
     "min": 7900,
     "minDate": "2026-09-27",
     "max": 13120,
     "maxDate": "2026-09-24",
-    "avg": 11843,
-    "latest": 12770,
-    "latestDate": "2026-11-20",
-    "observations": 52,
-    "days": 32
+    "avg": 11855,
+    "latest": 12510,
+    "latestDate": "2026-12-06",
+    "observations": 53,
+    "days": 33
    }
   },
   "chojeongtansansu-190ml-30gae": {
@@ -1861,7 +1879,7 @@
    "name": "초정탄산수, 190ml, 30개",
    "platform": "coupang",
    "cardPrice": 11900,
-   "cardPriceCheckedAt": "2026-11-20 09:35",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": null,
    "sourceUrl": "https://www.couprice.co.kr/products/x-8060571285",
    "couprice": {
@@ -1977,20 +1995,26 @@
      "price": 11900,
      "ts": "2026-11-20T09:35:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 11900,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-20T18:02:55.138131+00:00",
-   "lastObservedAt": "2026-11-20T09:35:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "stats": {
     "min": 10800,
     "minDate": "2026-09-21",
     "max": 11900,
-    "maxDate": "2026-11-17",
-    "avg": 10953,
+    "maxDate": "2026-12-06",
+    "avg": 11012,
     "latest": 11900,
-    "latestDate": "2026-11-20",
-    "observations": 15,
-    "days": 12
+    "latestDate": "2026-12-06",
+    "observations": 16,
+    "days": 13
    },
    "optionAnchor": 11900
   },
@@ -2048,7 +2072,7 @@
    "name": "클룹 애사비소다 오리지널 탄산음료, 500ml, 12개",
    "platform": "coupang",
    "cardPrice": 14000,
-   "cardPriceCheckedAt": "2026-11-20 09:35",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 36000,
    "sourceUrl": "https://www.couprice.co.kr/products/x-8054602080",
    "couprice": {
@@ -2110,20 +2134,26 @@
      "price": 14000,
      "ts": "2026-11-20T09:35:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 14000,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-25T19:49:36.040687+00:00",
-   "lastObservedAt": "2026-11-20T09:35:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "stats": {
     "min": 11190,
     "minDate": "2026-09-26",
     "max": 14000,
-    "maxDate": "2026-10-03",
-    "avg": 13063,
+    "maxDate": "2026-12-06",
+    "avg": 13197,
     "latest": 14000,
-    "latestDate": "2026-11-20",
-    "observations": 6,
-    "days": 5
+    "latestDate": "2026-12-06",
+    "observations": 7,
+    "days": 6
    },
    "optionAnchor": 14000
   },
@@ -2132,7 +2162,7 @@
    "name": "뉴케어 올프로틴 고소한맛, 245ml, 24개",
    "platform": "coupang",
    "cardPrice": 41320,
-   "cardPriceCheckedAt": "2026-11-20 09:35",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 79200,
    "sourceUrl": "https://www.couprice.co.kr/products/x-8391180879",
    "couprice": {
@@ -2644,28 +2674,34 @@
      "price": 41320,
      "ts": "2026-11-20T09:35:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 41320,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-20T22:02:33.172368+00:00",
-   "lastObservedAt": "2026-11-20T09:35:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "stats": {
     "min": 35120,
     "minDate": "2026-09-21",
     "max": 41320,
-    "maxDate": "2026-09-21",
-    "avg": 39039,
+    "maxDate": "2026-12-06",
+    "avg": 39067,
     "latest": 41320,
-    "latestDate": "2026-11-20",
-    "observations": 81,
-    "days": 27
+    "latestDate": "2026-12-06",
+    "observations": 82,
+    "days": 28
    }
   },
   "deodanbaek-deuringkeu-choko-250ml-18gae": {
    "id": "deodanbaek-deuringkeu-choko-250ml-18gae",
    "name": "더단백 드링크 초코, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 23930,
-   "cardPriceCheckedAt": "2026-11-20 07:45",
+   "cardPrice": 24100,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 34800,
    "sourceUrl": "https://www.couprice.co.kr/products/x-7411095382",
    "couprice": {
@@ -3015,28 +3051,34 @@
      "price": 23930,
      "ts": "2026-11-20T07:45:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 24100,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-20T12:03:18.628735+00:00",
-   "lastObservedAt": "2026-11-20T07:45:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "stats": {
     "min": 23070,
     "minDate": "2026-11-06",
     "max": 26500,
     "maxDate": "2026-10-09",
-    "avg": 24160,
-    "latest": 23930,
-    "latestDate": "2026-11-20",
-    "observations": 54,
-    "days": 27
+    "avg": 24159,
+    "latest": 24100,
+    "latestDate": "2026-12-06",
+    "observations": 55,
+    "days": 28
    }
   },
   "deodanbaek-40g-gohamryang-deuringkeu-deobeulchoko-350ml-20gae": {
    "id": "deodanbaek-40g-gohamryang-deuringkeu-deobeulchoko-350ml-20gae",
    "name": "더단백 40g 고함량 드링크 더블초코, 350ml, 20개",
    "platform": "coupang",
-   "cardPrice": 48080,
-   "cardPriceCheckedAt": "2026-11-22 20:50",
+   "cardPrice": 52350,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 78000,
    "source": "mart",
    "status": "tracking-started",
@@ -3059,21 +3101,27 @@
      "price": 48080,
      "ts": "2026-11-22T20:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 52350,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 48080,
     "minDate": "2026-11-22",
-    "max": 52020,
-    "maxDate": "2026-11-20",
-    "avg": 50647,
-    "latest": 48080,
-    "latestDate": "2026-11-22",
-    "observations": 3,
-    "days": 3
+    "max": 52350,
+    "maxDate": "2026-12-06",
+    "avg": 51072,
+    "latest": 52350,
+    "latestDate": "2026-12-06",
+    "observations": 4,
+    "days": 4
    },
    "sourceUrl": "https://www.couprice.co.kr/products/x-9304930044",
-   "lastObservedAt": "2026-11-22T20:50:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "selrekseu-peuropit-moka-chokolrit-250ml-18gae": {
    "id": "selrekseu-peuropit-moka-chokolrit-250ml-18gae",
@@ -3259,7 +3307,7 @@
    "name": "하이뮨 프로틴 밸런스 액티브 오리지널, 250ml, 18개",
    "platform": "coupang",
    "cardPrice": 28000,
-   "cardPriceCheckedAt": "2026-11-20 17:04",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 28000,
    "sourceUrl": "https://www.couprice.co.kr/products/x-6979534638",
    "couprice": {
@@ -3447,20 +3495,26 @@
      "price": 28000,
      "ts": "2026-11-20T17:04:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 28000,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-23T09:52:14.4785+00:00",
-   "lastObservedAt": "2026-11-20T17:04:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "stats": {
     "min": 23800,
     "minDate": "2026-10-06",
     "max": 28000,
-    "maxDate": "2026-09-26",
-    "avg": 26444,
+    "maxDate": "2026-12-06",
+    "avg": 26500,
     "latest": 28000,
-    "latestDate": "2026-11-20",
-    "observations": 27,
-    "days": 10
+    "latestDate": "2026-12-06",
+    "observations": 28,
+    "days": 11
    }
   },
   "teikeupit-maekseu-chokomat-peurotin-250ml-24gae": {
@@ -3468,7 +3522,7 @@
    "name": "테이크핏 맥스 초코맛 프로틴, 250ml, 24개",
    "platform": "coupang",
    "cardPrice": 32000,
-   "cardPriceCheckedAt": "2026-11-20 17:05",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 32000,
    "sourceUrl": "https://www.couprice.co.kr/products/x-7923580560",
    "couprice": {
@@ -4028,20 +4082,26 @@
      "price": 32000,
      "ts": "2026-11-20T17:05:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 32000,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-20T04:02:56.170727+00:00",
-   "lastObservedAt": "2026-11-20T17:05:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "stats": {
     "min": 15500,
     "minDate": "2026-09-23",
     "max": 32640,
     "maxDate": "2026-10-19",
-    "avg": 30383,
+    "avg": 30401,
     "latest": 32000,
-    "latestDate": "2026-11-20",
-    "observations": 89,
-    "days": 38
+    "latestDate": "2026-12-06",
+    "observations": 90,
+    "days": 39
    }
   },
   "kalobai-peopekteu-pawosweikeu-beulrende-choko-1-8kg": {
@@ -4122,8 +4182,8 @@
    "id": "meat-chicken-harim-iff-breast-2kg",
    "name": "하림 IFF 닭가슴살 (냉동), 2kg, 1개",
    "platform": "coupang",
-   "cardPrice": 19700,
-   "cardPriceCheckedAt": "2026-11-22 20:50",
+   "cardPrice": 22200,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 23100,
    "source": "mart",
    "status": "tracking-started",
@@ -4146,27 +4206,33 @@
      "price": 19700,
      "ts": "2026-11-22T20:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 22200,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 19700,
     "minDate": "2026-11-22",
     "max": 22200,
-    "maxDate": "2026-11-19",
-    "avg": 21367,
-    "latest": 19700,
-    "latestDate": "2026-11-22",
-    "observations": 3,
-    "days": 3
+    "maxDate": "2026-12-06",
+    "avg": 21575,
+    "latest": 22200,
+    "latestDate": "2026-12-06",
+    "observations": 4,
+    "days": 4
    },
-   "lastObservedAt": "2026-11-22T20:50:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "meat-chicken-harim-jayeonsilrok-breast-400g": {
    "id": "meat-chicken-harim-jayeonsilrok-breast-400g",
    "name": "하림 자연실록 무항생제 인증 닭가슴살 (냉장), 400g, 1개",
    "platform": "coupang",
-   "cardPrice": 6150,
-   "cardPriceCheckedAt": "2026-11-22 20:50",
+   "cardPrice": 6900,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 7190,
    "sourceUrl": "https://www.couprice.co.kr/products/x-162464612",
    "couprice": {
@@ -4210,20 +4276,26 @@
      "price": 6150,
      "ts": "2026-11-22T20:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 6900,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 6150,
     "minDate": "2026-11-19",
     "max": 6900,
-    "maxDate": "2026-11-20",
-    "avg": 6400,
-    "latest": 6150,
-    "latestDate": "2026-11-22",
-    "observations": 3,
-    "days": 3
+    "maxDate": "2026-12-06",
+    "avg": 6525,
+    "latest": 6900,
+    "latestDate": "2026-12-06",
+    "observations": 4,
+    "days": 4
    },
-   "lastObservedAt": "2026-11-22T20:50:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "meat-chicken-harim-jayeonsilrok-breast-1kg-3": {
    "id": "meat-chicken-harim-jayeonsilrok-breast-1kg-3",
@@ -4268,7 +4340,7 @@
    "name": "한강 무항생제 인증 IQF 닭 안심 (냉동), 2kg, 1개",
    "platform": "coupang",
    "cardPrice": 18400,
-   "cardPriceCheckedAt": "2026-11-20 16:58",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 18700,
    "source": "mart",
    "status": "tracking-started",
@@ -4285,20 +4357,26 @@
      "price": 18400,
      "ts": "2026-11-20T16:58:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 18400,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 18400,
     "minDate": "2026-11-16",
     "max": 18400,
-    "maxDate": "2026-11-16",
+    "maxDate": "2026-12-06",
     "avg": 18400,
     "latest": 18400,
-    "latestDate": "2026-11-20",
-    "observations": 2,
-    "days": 2
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-20T16:58:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "meat-chicken-harim-tenderloin-350g": {
    "id": "meat-chicken-harim-tenderloin-350g",
@@ -4341,8 +4419,8 @@
    "id": "meat-beef-gomgom-daepae-woosamgyup-1kg",
    "name": "곰곰 대패 우삼겹 (냉동), 1kg, 1개",
    "platform": "coupang",
-   "cardPrice": 15750,
-   "cardPriceCheckedAt": "2026-11-20 16:49",
+   "cardPrice": 16490,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 19490,
    "source": "mart",
    "status": "tracking-started",
@@ -4359,20 +4437,26 @@
      "price": 15750,
      "ts": "2026-11-20T16:49:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 16490,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 15750,
     "minDate": "2026-11-20",
-    "max": 16190,
-    "maxDate": "2026-11-17",
-    "avg": 15970,
-    "latest": 15750,
-    "latestDate": "2026-11-20",
-    "observations": 2,
-    "days": 2
+    "max": 16490,
+    "maxDate": "2026-12-06",
+    "avg": 16143,
+    "latest": 16490,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-20T16:49:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "meat-beef-au-buchaesal-steak-600g": {
    "id": "meat-beef-au-buchaesal-steak-600g",
@@ -4491,7 +4575,7 @@
    "name": "곰곰 돌돌말이 대패삼겹살 (냉동), 1kg, 1개",
    "platform": "coupang",
    "cardPrice": 9900,
-   "cardPriceCheckedAt": "2026-11-20 16:51",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 11000,
    "source": "mart",
    "status": "tracking-started",
@@ -4508,27 +4592,33 @@
      "price": 9900,
      "ts": "2026-11-20T16:51:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 9900,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 9900,
     "minDate": "2026-11-18",
     "max": 9900,
-    "maxDate": "2026-11-18",
+    "maxDate": "2026-12-06",
     "avg": 9900,
     "latest": 9900,
-    "latestDate": "2026-11-20",
-    "observations": 2,
-    "days": 2
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-20T16:51:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "meat-pork-gomgom-muyeongol-daepae-1-5kg": {
    "id": "meat-pork-gomgom-muyeongol-daepae-1-5kg",
    "name": "곰곰 돌돌말이 무연골 대패 삼겹살 (냉동), 1.5kg, 1개",
    "platform": "coupang",
-   "cardPrice": 16390,
-   "cardPriceCheckedAt": "2026-11-20 16:51",
+   "cardPrice": 15990,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 20990,
    "source": "mart",
    "status": "tracking-started",
@@ -4545,27 +4635,33 @@
      "price": 16390,
      "ts": "2026-11-20T16:51:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 15990,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
-    "min": 16390,
-    "minDate": "2026-11-17",
+    "min": 15990,
+    "minDate": "2026-12-06",
     "max": 16390,
-    "maxDate": "2026-11-17",
-    "avg": 16390,
-    "latest": 16390,
-    "latestDate": "2026-11-20",
-    "observations": 2,
-    "days": 2
+    "maxDate": "2026-11-20",
+    "avg": 16257,
+    "latest": 15990,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-20T16:51:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "meat-pork-moamit-canada-moksal-1kg": {
    "id": "meat-pork-moamit-canada-moksal-1kg",
    "name": "모아미트 캐나다산 보리먹인 암퇘지 목살 구이용 (냉장), 1kg, 1개",
    "platform": "coupang",
    "cardPrice": 14770,
-   "cardPriceCheckedAt": "2026-11-20 16:55",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 22660,
    "source": "mart",
    "status": "tracking-started",
@@ -4582,27 +4678,33 @@
      "price": 14770,
      "ts": "2026-11-20T16:55:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 14770,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 14770,
     "minDate": "2026-11-16",
     "max": 14770,
-    "maxDate": "2026-11-16",
+    "maxDate": "2026-12-06",
     "avg": 14770,
     "latest": 14770,
-    "latestDate": "2026-11-20",
-    "observations": 2,
-    "days": 2
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-20T16:55:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "meat-pork-dodram-handon-samgyeopsal-1kg": {
    "id": "meat-pork-dodram-handon-samgyeopsal-1kg",
    "name": "도드람 한돈 1등급 삼겹살 구이용 (냉장), 1kg, 1개",
    "platform": "coupang",
-   "cardPrice": 21390,
-   "cardPriceCheckedAt": "2026-11-20 16:53",
+   "cardPrice": 28210,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "cardListPrice": 38000,
    "source": "mart",
    "status": "tracking-started",
@@ -4619,27 +4721,33 @@
      "price": 21390,
      "ts": "2026-11-20T16:53:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 28210,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 21390,
     "minDate": "2026-11-20",
-    "max": 24230,
-    "maxDate": "2026-11-16",
-    "avg": 22810,
-    "latest": 21390,
-    "latestDate": "2026-11-20",
-    "observations": 2,
-    "days": 2
+    "max": 28210,
+    "maxDate": "2026-12-06",
+    "avg": 24610,
+    "latest": 28210,
+    "latestDate": "2026-12-06",
+    "observations": 3,
+    "days": 3
    },
-   "lastObservedAt": "2026-11-20T16:53:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "mitree-jaieoneteu-dakgaseomsal-bokkeumbap-300g-12gae": {
    "id": "mitree-jaieoneteu-dakgaseomsal-bokkeumbap-300g-12gae",
    "name": "미트리 자이언트 닭가슴살 볶음밥 3종 혼합, 300g, 12개",
    "platform": "coupang",
-   "cardPrice": 40500,
-   "cardPriceCheckedAt": "2026-11-22 20:50",
+   "cardPrice": 39600,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8498900048?itemId=24600730397&vendorItemId=91612791332",
    "coupang": {
     "productId": "8498900048"
@@ -4653,20 +4761,26 @@
      "price": 40500,
      "ts": "2026-11-22T20:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 39600,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
-    "min": 40500,
-    "minDate": "2026-11-22",
+    "min": 39600,
+    "minDate": "2026-12-06",
     "max": 40500,
     "maxDate": "2026-11-22",
-    "avg": 40500,
-    "latest": 40500,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "avg": 40050,
+    "latest": 39600,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T20:50:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 54000
   },
   "heodak-gimchikonjak-bokkeumbap-250g-16gae": {
@@ -4674,7 +4788,7 @@
    "name": "허닭 닭가슴살 김치곤약볶음밥, 250g, 16개",
    "platform": "coupang",
    "cardPrice": 39890,
-   "cardPriceCheckedAt": "2026-11-22 20:50",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/195110274?itemId=20199504665&vendorItemId=5252664887",
    "coupang": {
     "productId": "195110274"
@@ -4688,20 +4802,26 @@
      "price": 39890,
      "ts": "2026-11-22T20:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 39890,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 39890,
     "minDate": "2026-11-22",
     "max": 39890,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 39890,
     "latest": 39890,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T20:50:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 62400
   },
   "heodak-ganjanggyeran-gonjak-bokkeumbap-250g-12p": {
@@ -4813,7 +4933,7 @@
    "name": "웰치스 제로 애플망고맛, 355ml, 24개",
    "platform": "coupang",
    "cardPrice": 15900,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/9409709264?itemId=27958049331&vendorItemId=94916134748",
    "coupang": {
     "productId": "9409709264"
@@ -4827,27 +4947,33 @@
      "price": 15900,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 15900,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 15900,
     "minDate": "2026-11-22",
     "max": 15900,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 15900,
     "latest": 15900,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "monster-ultra-355ml-24": {
    "id": "monster-ultra-355ml-24",
    "name": "몬스터에너지 울트라, 355ml, 24개",
    "platform": "coupang",
-   "cardPrice": 30290,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPrice": 30190,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8424947419?itemId=24411503064",
    "coupang": {
     "productId": "8424947419"
@@ -4861,20 +4987,26 @@
      "price": 30290,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 30190,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
-    "min": 30290,
-    "minDate": "2026-11-22",
+    "min": 30190,
+    "minDate": "2026-12-06",
     "max": 30290,
     "maxDate": "2026-11-22",
-    "avg": 30290,
-    "latest": 30290,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "avg": 30240,
+    "latest": 30190,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 43200
   },
   "tamsa-saemmul-2l-12": {
@@ -4882,7 +5014,7 @@
    "name": "탐사 샘물 무라벨, 2L, 12개",
    "platform": "coupang",
    "cardPrice": 5590,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/7689270513?itemId=20877904723",
    "coupang": {
     "productId": "7689270513"
@@ -4896,28 +5028,34 @@
      "price": 5590,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5590,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 5590,
     "minDate": "2026-11-22",
     "max": 5590,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 5590,
     "latest": 5590,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 9980
   },
   "yozm-greek-plain-450g": {
    "id": "yozm-greek-plain-450g",
    "name": "요즘 그릭요거트 플레인, 450g, 1개",
    "platform": "coupang",
-   "cardPrice": 11470,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPrice": 13500,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/331527359?itemId=28086202366",
    "coupang": {
     "productId": "331527359"
@@ -4931,20 +5069,26 @@
      "price": 11470,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 13500,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 11470,
     "minDate": "2026-11-22",
-    "max": 11470,
-    "maxDate": "2026-11-22",
-    "avg": 11470,
-    "latest": 11470,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 13500,
+    "maxDate": "2026-12-06",
+    "avg": 12485,
+    "latest": 13500,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 12750
   },
   "hoodis-greek-plain-450g-3": {
@@ -4985,8 +5129,8 @@
    "id": "dryou-proteinbar-crunch-560g",
    "name": "닥터유 프로 단백질바 크런치, 560g, 1개 (70g×8)",
    "platform": "coupang",
-   "cardPrice": 14400,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPrice": 16000,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/7537130432?itemId=18737915707",
    "coupang": {
     "productId": "7537130432"
@@ -5000,20 +5144,26 @@
      "price": 14400,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 16000,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 14400,
     "minDate": "2026-11-22",
-    "max": 14400,
-    "maxDate": "2026-11-22",
-    "avg": 14400,
-    "latest": 14400,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 16000,
+    "maxDate": "2026-12-06",
+    "avg": 15200,
+    "latest": 16000,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 16000
   },
   "post-proteinbar-mini-231g-2": {
@@ -5055,8 +5205,8 @@
    "id": "almondbreeze-unsweet-190ml-24",
    "name": "아몬드브리즈 언스위트, 190ml, 24개",
    "platform": "coupang",
-   "cardPrice": 15670,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPrice": 15770,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/329389373?itemId=9060755624&vendorItemId=3006697064",
    "coupang": {
     "productId": "329389373"
@@ -5070,28 +5220,34 @@
      "price": 15670,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 15770,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 15670,
     "minDate": "2026-11-22",
-    "max": 15670,
-    "maxDate": "2026-11-22",
-    "avg": 15670,
-    "latest": 15670,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 15770,
+    "maxDate": "2026-12-06",
+    "avg": 15720,
+    "latest": 15770,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 26400
   },
   "matitdak-steak-100g-10": {
    "id": "matitdak-steak-100g-10",
    "name": "맛있닭 닭가슴살 스테이크 오리지널, 100g, 10개",
    "platform": "coupang",
-   "cardPrice": 18480,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPrice": 19620,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8721477488?itemId=25222871430&vendorItemId=92219201893",
    "coupang": {
     "productId": "8721477488"
@@ -5105,28 +5261,34 @@
      "price": 18480,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 19620,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 18480,
     "minDate": "2026-11-22",
-    "max": 18480,
-    "maxDate": "2026-11-22",
-    "avg": 18480,
-    "latest": 18480,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 19620,
+    "maxDate": "2026-12-06",
+    "avg": 19050,
+    "latest": 19620,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 19880
   },
   "itmate-sausage-100g-20": {
    "id": "itmate-sausage-100g-20",
    "name": "잇메이트 닭가슴살 소시지 5종 혼합, 100g, 20개",
    "platform": "coupang",
-   "cardPrice": 33800,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPrice": 46400,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/7427855563?vendorItemId=70259022008",
    "coupang": {
     "productId": "7427855563"
@@ -5140,20 +5302,26 @@
      "price": 33800,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 46400,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 33800,
     "minDate": "2026-11-22",
-    "max": 33800,
-    "maxDate": "2026-11-22",
-    "avg": 33800,
-    "latest": 33800,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 46400,
+    "maxDate": "2026-12-06",
+    "avg": 40100,
+    "latest": 46400,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 46800
   },
   "heodak-cube-5jong-100g-20": {
@@ -5161,7 +5329,7 @@
    "name": "허닭 한입 닭가슴살 큐브 5종 혼합, 100g, 20개",
    "platform": "coupang",
    "cardPrice": 35990,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/1772224246?itemId=20012402727&vendorItemId=71005765859",
    "coupang": {
     "productId": "1772224246"
@@ -5175,20 +5343,26 @@
      "price": 35990,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 35990,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 35990,
     "minDate": "2026-11-22",
     "max": 35990,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 35990,
     "latest": 35990,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00",
+   "lastObservedAt": "2026-12-06T09:45:00+09:00",
    "cardListPrice": 40900
   },
   "harim-blackpepper-100g-10": {
@@ -5299,7 +5473,7 @@
    "name": "고급진 캐나다산 목살 구이용 (냉장), 1kg, 1개",
    "platform": "coupang",
    "cardPrice": 14060,
-   "cardPriceCheckedAt": "2026-11-22 21:20",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8259218904?itemId=23790226690",
    "coupang": {
     "productId": "8259218904"
@@ -5313,20 +5487,26 @@
      "price": 14060,
      "ts": "2026-11-22T21:20:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 14060,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 14060,
     "minDate": "2026-11-22",
     "max": 14060,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 14060,
     "latest": 14060,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T21:20:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "au-hongdukke-slice-500g-2": {
    "id": "au-hongdukke-slice-500g-2",
@@ -5366,8 +5546,8 @@
    "id": "deodanbaek-deuringkeu-ttalgi-250ml-18gae",
    "name": "더단백 드링크 딸기, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 23290,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 23750,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/7814209814?itemId=21359437294&vendorItemId=88266164587",
    "coupang": {
     "productId": "7814209814"
@@ -5381,27 +5561,33 @@
      "price": 23290,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 23750,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 23290,
     "minDate": "2026-11-22",
-    "max": 23290,
-    "maxDate": "2026-11-22",
-    "avg": 23290,
-    "latest": 23290,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 23750,
+    "maxDate": "2026-12-06",
+    "avg": 23520,
+    "latest": 23750,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "deodanbaek-deuringkeu-keopi-a-250ml-18gae": {
    "id": "deodanbaek-deuringkeu-keopi-a-250ml-18gae",
    "name": "더단백 드링크 커피 A, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 23980,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 23930,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/7411107327?itemId=19202399565&vendorItemId=81135143112",
    "coupang": {
     "productId": "7411107327"
@@ -5415,20 +5601,26 @@
      "price": 23980,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 23930,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
-    "min": 23980,
-    "minDate": "2026-11-22",
+    "min": 23930,
+    "minDate": "2026-12-06",
     "max": 23980,
     "maxDate": "2026-11-22",
-    "avg": 23980,
-    "latest": 23980,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "avg": 23955,
+    "latest": 23930,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "deodanbaek-deuringkeu-karamel-250ml-18gae": {
    "id": "deodanbaek-deuringkeu-karamel-250ml-18gae",
@@ -5468,8 +5660,8 @@
    "id": "deodanbaek-deuringkeu-banana-250ml-18gae",
    "name": "더단백 드링크 바나나, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 27540,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 27900,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/7821923664?itemId=21248069591&vendorItemId=88308626475",
    "coupang": {
     "productId": "7821923664"
@@ -5483,27 +5675,33 @@
      "price": 27540,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 27900,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 27540,
     "minDate": "2026-11-22",
-    "max": 27540,
-    "maxDate": "2026-11-22",
-    "avg": 27540,
-    "latest": 27540,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 27900,
+    "maxDate": "2026-12-06",
+    "avg": 27720,
+    "latest": 27900,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "deodanbaek-melron-250ml-18gae": {
    "id": "deodanbaek-melron-250ml-18gae",
    "name": "더단백 멜론, 250ml, 18개",
    "platform": "coupang",
    "cardPrice": 23750,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8308582418?itemId=23972733461&vendorItemId=90994072738",
    "coupang": {
     "productId": "8308582418"
@@ -5517,27 +5715,33 @@
      "price": 23750,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 23750,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 23750,
     "minDate": "2026-11-22",
     "max": 23750,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 23750,
     "latest": 23750,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "deodanbaek-deuringkeu-milkteu-250ml-18gae": {
    "id": "deodanbaek-deuringkeu-milkteu-250ml-18gae",
    "name": "더단백 드링크 밀크티, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 27340,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 27900,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/7821929485?vendorItemId=88308658437",
    "coupang": {
     "productId": "7821929485"
@@ -5551,27 +5755,33 @@
      "price": 27340,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 27900,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 27340,
     "minDate": "2026-11-22",
-    "max": 27340,
-    "maxDate": "2026-11-22",
-    "avg": 27340,
-    "latest": 27340,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 27900,
+    "maxDate": "2026-12-06",
+    "avg": 27620,
+    "latest": 27900,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "deodanbaek-deuringkeu-minteuchoko-250ml-18gae": {
    "id": "deodanbaek-deuringkeu-minteuchoko-250ml-18gae",
    "name": "더단백 드링크 민트초코, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 25450,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 26580,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/9422053894?vendorItemId=95276536420",
    "coupang": {
     "productId": "9422053894"
@@ -5585,27 +5795,33 @@
      "price": 25450,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 26580,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 25450,
     "minDate": "2026-11-22",
-    "max": 25450,
-    "maxDate": "2026-11-22",
-    "avg": 25450,
-    "latest": 25450,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 26580,
+    "maxDate": "2026-12-06",
+    "avg": 26015,
+    "latest": 26580,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "deodanbaek-deuringkeu-dakeuchoko-330ml-12gae": {
    "id": "deodanbaek-deuringkeu-dakeuchoko-330ml-12gae",
    "name": "더단백 드링크 다크초코, 330ml, 12개",
    "platform": "coupang",
-   "cardPrice": 24410,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 27260,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/9165375222?itemId=27003819134&vendorItemId=93972516698",
    "coupang": {
     "productId": "9165375222"
@@ -5619,27 +5835,33 @@
      "price": 24410,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 27260,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 24410,
     "minDate": "2026-11-22",
-    "max": 24410,
-    "maxDate": "2026-11-22",
-    "avg": 24410,
-    "latest": 24410,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 27260,
+    "maxDate": "2026-12-06",
+    "avg": 25835,
+    "latest": 27260,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "binggeure-deodanbaek-6jong-gihoek-250ml-18gae": {
    "id": "binggeure-deodanbaek-6jong-gihoek-250ml-18gae",
    "name": "더단백 6종 기획(초코·카라멜·커피·딸기·바나나·멜론), 250ml, 18개",
    "platform": "coupang",
    "cardPrice": 26190,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8628856177?itemId=25036110037&vendorItemId=92040776124",
    "coupang": {
     "productId": "8628856177"
@@ -5653,27 +5875,33 @@
      "price": 26190,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 26190,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 26190,
     "minDate": "2026-11-22",
     "max": 26190,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 26190,
     "latest": 26190,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "selrekseu-peuropit-ttalgichoko-250ml-18gae": {
    "id": "selrekseu-peuropit-ttalgichoko-250ml-18gae",
    "name": "셀렉스 프로핏 딸기초코, 250ml, 18개",
    "platform": "coupang",
    "cardPrice": 27900,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8817045827?itemId=26033649782&vendorItemId=95580940394",
    "coupang": {
     "productId": "8817045827"
@@ -5687,27 +5915,33 @@
      "price": 27900,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 27900,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 27900,
     "minDate": "2026-11-22",
     "max": 27900,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 27900,
     "latest": 27900,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "selrekseu-peuropit-banana-250ml-18gae": {
    "id": "selrekseu-peuropit-banana-250ml-18gae",
    "name": "셀렉스 프로핏 바나나, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 26880,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 26140,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8397547499?vendorItemId=94499748277",
    "coupang": {
     "productId": "8397547499"
@@ -5721,27 +5955,33 @@
      "price": 26880,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 26140,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
-    "min": 26880,
-    "minDate": "2026-11-22",
+    "min": 26140,
+    "minDate": "2026-12-06",
     "max": 26880,
     "maxDate": "2026-11-22",
-    "avg": 26880,
-    "latest": 26880,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "avg": 26510,
+    "latest": 26140,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "selrekseu-peuropit-milkeubanilla-250ml-18gae": {
    "id": "selrekseu-peuropit-milkeubanilla-250ml-18gae",
    "name": "셀렉스 프로핏 밀크 바닐라, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 26900,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 27700,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8415619462?vendorItemId=86983543109",
    "coupang": {
     "productId": "8415619462"
@@ -5755,20 +5995,26 @@
      "price": 26900,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 27700,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 26900,
     "minDate": "2026-11-22",
-    "max": 26900,
-    "maxDate": "2026-11-22",
-    "avg": 26900,
-    "latest": 26900,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 27700,
+    "maxDate": "2026-12-06",
+    "avg": 27300,
+    "latest": 27700,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "teikeupit-maekseu-gosohanmat-250ml-18gae": {
    "id": "teikeupit-maekseu-gosohanmat-250ml-18gae",
@@ -5809,7 +6055,7 @@
    "name": "테이크핏 맥스 딸기맛, 250ml, 18개",
    "platform": "coupang",
    "cardPrice": 24750,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/9675021781?itemId=28988522015&vendorItemId=95917380113",
    "coupang": {
     "productId": "9675021781"
@@ -5823,20 +6069,26 @@
      "price": 24750,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 24750,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 24750,
     "minDate": "2026-11-22",
     "max": 24750,
-    "maxDate": "2026-11-22",
+    "maxDate": "2026-12-06",
     "avg": 24750,
     "latest": 24750,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "teikeupit-maekseu-4jong-honhap-250ml-12pae": {
    "id": "teikeupit-maekseu-4jong-honhap-250ml-12pae",
@@ -5876,8 +6128,8 @@
    "id": "dakteoyu-peuro-40g-deuringkeu-choko-350ml-20gae",
    "name": "닥터유 프로 단백질 40g 드링크 초코, 350ml, 20개",
    "platform": "coupang",
-   "cardPrice": 47110,
-   "cardPriceCheckedAt": "2026-11-22 23:40",
+   "cardPrice": 49440,
+   "cardPriceCheckedAt": "2026-12-06 09:45",
    "sourceUrl": "https://www.coupang.com/vp/products/8411577572?itemId=23873191270&vendorItemId=93469483090",
    "coupang": {
     "productId": "8411577572"
@@ -5891,20 +6143,26 @@
      "price": 47110,
      "ts": "2026-11-22T23:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 49440,
+     "ts": "2026-12-06T09:45:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 47110,
     "minDate": "2026-11-22",
-    "max": 47110,
-    "maxDate": "2026-11-22",
-    "avg": 47110,
-    "latest": 47110,
-    "latestDate": "2026-11-22",
-    "observations": 1,
-    "days": 1
+    "max": 49440,
+    "maxDate": "2026-12-06",
+    "avg": 48275,
+    "latest": 49440,
+    "latestDate": "2026-12-06",
+    "observations": 2,
+    "days": 2
    },
-   "lastObservedAt": "2026-11-22T23:40:00+09:00"
+   "lastObservedAt": "2026-12-06T09:45:00+09:00"
   },
   "dakteoyu-peuro-40g-deuringkeu-ttalgi-350ml-20gae": {
    "id": "dakteoyu-peuro-40g-deuringkeu-ttalgi-350ml-20gae",
