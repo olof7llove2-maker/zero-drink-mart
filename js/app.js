@@ -1571,11 +1571,10 @@ function renderTiles() {
     }).join("");
 }
 
-/* r55 — 카테고리 탭 '판매처별 모아보기' 칩 (재영 님: 카톡 톡딜은 빼고 쿠팡·토스·네이버 3개만) */
+/* r55 — 카테고리 탭 '판매처별 모아보기' 칩 (r79: 실제로 상품이 있는 쿠팡·토스만) */
 const STORE_TILES = [
   { id: "coupang", label: "쿠팡" },
   { id: "toss", label: "토스" },
-  { id: "naver", label: "네이버" },
 ];
 function storeKeysOf(p) {
   return buyOptions(p).map((o) => o.key);
@@ -2099,7 +2098,7 @@ function shareLinkFor(p) {
   return p ? `${SHARE_BASE}/?p=${encodeURIComponent(p.id)}` : `${SHARE_BASE}/`;
 }
 function shareTextFor(p) {
-  if (!p) return "쿠팡·토스·네이버·카톡 톡딜 최저가를 모아 비교하는 띠니예요. 직접 팔지 않고 원래 판매처로 연결해요.";
+  if (!p) return "쿠팡·토스 최저가를 모아 비교하는 띠니예요. 직접 팔지 않고 원래 판매처로 연결해요.";
   const price = p.price != null ? `${won(p.price)} · ` : "";
   const v = measureValue(p);
   const unit = v != null ? `${Math.round(v)}원 / ${measureLabel(p)}` : "";
