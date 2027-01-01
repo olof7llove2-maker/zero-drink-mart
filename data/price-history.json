@@ -1319,15 +1319,15 @@
    ],
    "previousSkipped": "r59에서 옵션 불일치로 보류한 5종 — r61에서 정리 완료"
   },
-  "note": "r81(2026-12-25) — 18일 이상 지난(priceCheckedAt < 2026-12-07) 상품 24종(쿠팡 12·토스 12)과 그 가격 이력을 함께 제거(82→58종). 빈 카테고리 3곳(shake·bar·bagel) 숨김."
+  "note": "r82(2027-01-01) — 주 1회 핵심 10종 확인: 변경 5종(자연실록 400g 5,900→4,950 최저가 갱신 포함) · 그대로 4종 · 미확인 1종(셀렉스 밀크 바닐라)."
  },
  "products": {
   "kokakolra-jero-190ml-30gae": {
    "id": "kokakolra-jero-190ml-30gae",
    "name": "코카콜라 제로, 190ml, 30개",
    "platform": "coupang",
-   "cardPrice": 15740,
-   "cardPriceCheckedAt": "2026-12-14 02:40",
+   "cardPrice": 15160,
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 21600,
    "sourceUrl": "https://www.couprice.co.kr/products/x-8174473713",
    "couprice": {
@@ -1371,20 +1371,26 @@
      "price": 15740,
      "ts": "2026-12-14T02:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 15160,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
-    "min": 15740,
-    "minDate": "2026-11-17",
+    "min": 15160,
+    "minDate": "2027-01-01",
     "max": 15740,
     "maxDate": "2026-12-14",
-    "avg": 15740,
-    "latest": 15740,
-    "latestDate": "2026-12-14",
-    "observations": 3,
-    "days": 3
+    "avg": 15595,
+    "latest": 15160,
+    "latestDate": "2027-01-01",
+    "observations": 4,
+    "days": 4
    },
-   "lastObservedAt": "2026-12-14T02:40:00+09:00"
+   "lastObservedAt": "2027-01-01T21:10:00+09:00"
   },
   "haetaehtb-galbaesaida-jero-185ml-30gae": {
    "id": "haetaehtb-galbaesaida-jero-185ml-30gae",
@@ -1440,7 +1446,7 @@
    "name": "스프라이트 제로 사이다, 500ml, 24개",
    "platform": "coupang",
    "cardPrice": 16050,
-   "cardPriceCheckedAt": "2026-12-25 00:50",
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 38800,
    "source": "mart",
    "status": "tracking-started",
@@ -1475,6 +1481,12 @@
      "price": 16050,
      "ts": "2026-12-25T00:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 16050,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
@@ -1482,20 +1494,20 @@
     "minDate": "2026-12-25",
     "max": 16530,
     "maxDate": "2026-12-06",
-    "avg": 16354,
+    "avg": 16303,
     "latest": 16050,
-    "latestDate": "2026-12-25",
-    "observations": 5,
-    "days": 5
+    "latestDate": "2027-01-01",
+    "observations": 6,
+    "days": 6
    },
-   "lastObservedAt": "2026-12-25T00:50:00+09:00"
+   "lastObservedAt": "2027-01-01T21:10:00+09:00"
   },
   "narangd-cider-zero": {
    "id": "narangd-cider-zero",
    "name": "나랑드사이다 제로, 245ml, 30개",
    "platform": "coupang",
-   "cardPrice": 12770,
-   "cardPriceCheckedAt": "2026-12-25 00:50",
+   "cardPrice": 12600,
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 15000,
    "sourceUrl": "https://www.couprice.co.kr/products/x-7447842898",
    "couprice": {
@@ -1845,20 +1857,26 @@
      "price": 12770,
      "ts": "2026-12-25T00:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 12600,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-22T10:02:43.259366+00:00",
-   "lastObservedAt": "2026-12-25T00:50:00+09:00",
+   "lastObservedAt": "2027-01-01T21:10:00+09:00",
    "stats": {
     "min": 7900,
     "minDate": "2026-09-27",
     "max": 13120,
     "maxDate": "2026-09-24",
-    "avg": 11872,
-    "latest": 12770,
-    "latestDate": "2026-12-25",
-    "observations": 54,
-    "days": 34
+    "avg": 11886,
+    "latest": 12600,
+    "latestDate": "2027-01-01",
+    "observations": 55,
+    "days": 35
    }
   },
   "chojeongtansansu-190ml-30gae": {
@@ -2662,8 +2680,8 @@
    "id": "deodanbaek-deuringkeu-choko-250ml-18gae",
    "name": "더단백 드링크 초코, 250ml, 18개",
    "platform": "coupang",
-   "cardPrice": 24450,
-   "cardPriceCheckedAt": "2026-12-25 00:50",
+   "cardPrice": 24550,
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 34800,
    "sourceUrl": "https://www.couprice.co.kr/products/x-7411095382",
    "couprice": {
@@ -3031,20 +3049,26 @@
      "price": 24450,
      "ts": "2026-12-25T00:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 24550,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "firstObservedAt": "2026-09-20T12:03:18.628735+00:00",
-   "lastObservedAt": "2026-12-25T00:50:00+09:00",
+   "lastObservedAt": "2027-01-01T21:10:00+09:00",
    "stats": {
     "min": 23070,
     "minDate": "2026-11-06",
     "max": 26500,
     "maxDate": "2026-10-09",
-    "avg": 24170,
-    "latest": 24450,
-    "latestDate": "2026-12-25",
-    "observations": 57,
-    "days": 30
+    "avg": 24177,
+    "latest": 24550,
+    "latestDate": "2027-01-01",
+    "observations": 58,
+    "days": 31
    }
   },
   "deodanbaek-40g-gohamryang-deuringkeu-deobeulchoko-350ml-20gae": {
@@ -3157,7 +3181,7 @@
    "name": "하림 IFF 닭가슴살 (냉동), 2kg, 1개",
    "platform": "coupang",
    "cardPrice": 22200,
-   "cardPriceCheckedAt": "2026-12-25 00:50",
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 23100,
    "source": "mart",
    "status": "tracking-started",
@@ -3192,27 +3216,33 @@
      "price": 22200,
      "ts": "2026-12-25T00:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 22200,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 19700,
     "minDate": "2026-11-22",
     "max": 22200,
-    "maxDate": "2026-12-25",
-    "avg": 21700,
+    "maxDate": "2027-01-01",
+    "avg": 21783,
     "latest": 22200,
-    "latestDate": "2026-12-25",
-    "observations": 5,
-    "days": 5
+    "latestDate": "2027-01-01",
+    "observations": 6,
+    "days": 6
    },
-   "lastObservedAt": "2026-12-25T00:50:00+09:00"
+   "lastObservedAt": "2027-01-01T21:10:00+09:00"
   },
   "meat-chicken-harim-jayeonsilrok-breast-400g": {
    "id": "meat-chicken-harim-jayeonsilrok-breast-400g",
    "name": "하림 자연실록 무항생제 인증 닭가슴살 (냉장), 400g, 1개",
    "platform": "coupang",
-   "cardPrice": 5900,
-   "cardPriceCheckedAt": "2026-12-25 00:50",
+   "cardPrice": 4950,
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 7190,
    "sourceUrl": "https://www.couprice.co.kr/products/x-162464612",
    "couprice": {
@@ -3268,27 +3298,33 @@
      "price": 5900,
      "ts": "2026-12-25T00:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 4950,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
-    "min": 5900,
-    "minDate": "2026-12-25",
+    "min": 4950,
+    "minDate": "2027-01-01",
     "max": 6900,
     "maxDate": "2026-12-06",
-    "avg": 6400,
-    "latest": 5900,
-    "latestDate": "2026-12-25",
-    "observations": 5,
-    "days": 5
+    "avg": 6158,
+    "latest": 4950,
+    "latestDate": "2027-01-01",
+    "observations": 6,
+    "days": 6
    },
-   "lastObservedAt": "2026-12-25T00:50:00+09:00"
+   "lastObservedAt": "2027-01-01T21:10:00+09:00"
   },
   "meat-chicken-harim-jayeonsilrok-breast-1kg-3": {
    "id": "meat-chicken-harim-jayeonsilrok-breast-1kg-3",
    "name": "하림 자연실록 무항생제 닭가슴살 (냉동), 1kg, 3개",
    "platform": "coupang",
    "cardPrice": 30650,
-   "cardPriceCheckedAt": "2026-12-25 00:50",
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 30650,
    "source": "mart",
    "status": "tracking-started",
@@ -3311,21 +3347,27 @@
      "price": 30650,
      "ts": "2026-12-25T00:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 30650,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 24450,
     "minDate": "2026-11-19",
     "max": 30650,
-    "maxDate": "2026-12-25",
-    "avg": 28083,
+    "maxDate": "2027-01-01",
+    "avg": 28725,
     "latest": 30650,
-    "latestDate": "2026-12-25",
-    "observations": 3,
-    "days": 3
+    "latestDate": "2027-01-01",
+    "observations": 4,
+    "days": 4
    },
    "sourceUrl": "https://www.couprice.co.kr/products/x-8853526798",
-   "lastObservedAt": "2026-12-25T00:50:00+09:00"
+   "lastObservedAt": "2027-01-01T21:10:00+09:00"
   },
   "meat-chicken-hangang-iqf-tenderloin-2kg": {
    "id": "meat-chicken-hangang-iqf-tenderloin-2kg",
@@ -3424,7 +3466,7 @@
    "name": "곰곰 대패 우삼겹 (냉동), 1kg, 1개",
    "platform": "coupang",
    "cardPrice": 16490,
-   "cardPriceCheckedAt": "2026-12-25 00:50",
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 19490,
    "source": "mart",
    "status": "tracking-started",
@@ -3459,27 +3501,33 @@
      "price": 16490,
      "ts": "2026-12-25T00:50:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 16490,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
     "min": 15750,
     "minDate": "2026-11-20",
     "max": 16490,
-    "maxDate": "2026-12-25",
-    "avg": 16282,
+    "maxDate": "2027-01-01",
+    "avg": 16317,
     "latest": 16490,
-    "latestDate": "2026-12-25",
-    "observations": 5,
-    "days": 5
+    "latestDate": "2027-01-01",
+    "observations": 6,
+    "days": 6
    },
-   "lastObservedAt": "2026-12-25T00:50:00+09:00"
+   "lastObservedAt": "2027-01-01T21:10:00+09:00"
   },
   "meat-beef-gomgom-au-buchaesal-gui-600g": {
    "id": "meat-beef-gomgom-au-buchaesal-gui-600g",
    "name": "곰곰 호주산 부채살 구이용 (냉장), 600g, 1팩",
    "platform": "coupang",
-   "cardPrice": 23890,
-   "cardPriceCheckedAt": "2026-12-14 02:40",
+   "cardPrice": 22890,
+   "cardPriceCheckedAt": "2027-01-01 21:10",
    "cardListPrice": 23990,
    "source": "mart",
    "status": "tracking-started",
@@ -3502,6 +3550,12 @@
      "price": 23890,
      "ts": "2026-12-14T02:40:00+09:00",
      "src": "mart"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 22890,
+     "ts": "2027-01-01T21:10:00+09:00",
+     "src": "mart"
     }
    ],
    "stats": {
@@ -3509,13 +3563,13 @@
     "minDate": "2026-11-19",
     "max": 23890,
     "maxDate": "2026-12-14",
-    "avg": 22970,
-    "latest": 23890,
-    "latestDate": "2026-12-14",
-    "observations": 3,
-    "days": 3
+    "avg": 22950,
+    "latest": 22890,
+    "latestDate": "2027-01-01",
+    "observations": 4,
+    "days": 4
    },
-   "lastObservedAt": "2026-12-14T02:40:00+09:00"
+   "lastObservedAt": "2027-01-01T21:10:00+09:00"
   },
   "meat-pork-gomgom-daepae-samgyeop-1kg-2": {
    "id": "meat-pork-gomgom-daepae-samgyeop-1kg-2",
